@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Рюкзак «Студент»",
+    "category": "bags",
+    "price": 2490,
+    "discountPercent": 10,
+    "rating": 4.7,
+    "isAvailable": true,
+    "image": "images/product-1.jpg",
+    "description": "Вместительный рюкзак объёмом 20 л с отделением для ноутбука до 15,6\" и мягкой спинкой."
+  },
+  {
+    "id": 2,
+    "title": "Набор тетрадей «Курс»",
+    "category": "stationery",
+    "price": 890,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "isAvailable": true,
+    "image": "images/product-2.jpg",
+    "description": "Комплект из 5 тетрадей в клетку по 48 листов с яркими обложками."
+  },
+  {
+    "id": 3,
+    "title": "Наушники «Фокус»",
+    "category": "tech",
+    "price": 3990,
+    "discountPercent": 20,
+    "rating": 4.2,
+    "isAvailable": false,
+    "image": "images/product-3.jpg",
+    "description": "Накладные наушники с шумоподавлением для тихих занятий и поездок."
+  },
+  {
+    "id": 4,
+    "title": "Набор ручек и маркеров",
+    "category": "stationery",
+    "price": 450,
+    "discountPercent": 10,
+    "rating": 4.0,
+    "isAvailable": true,
+    "image": "images/product-4.jpg",
+    "description": "12 цветных ручек и 6 маркеров для конспектов, заметок и оформления проектов."
+  },
+  {
+    "id": 5,
+    "title": "Термос «Горячий»",
+    "category": "tech",
+    "price": 1290,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "isAvailable": true,
+    "image": "images/product-5.jpg",
+    "description": "Термос 0,5 л из нержавеющей стали: держит тепло до 12 часов."
+  },
+  {
+    "id": 6,
+    "title": "Лампа «Светлячок»",
+    "category": "light",
+    "price": 1890,
+    "discountPercent": 0,
+    "rating": 4.1,
+    "isAvailable": true,
+    "image": "images/product-6.jpg",
+    "description": "Настольная LED-лампа с регулировкой яркости и температуры света."
+  },
+  {
+    "id": 7,
+    "title": "Пенал «Учёный кот»",
+    "category": "bags",
+    "price": 690,
+    "discountPercent": 10,
+    "rating": 4.6,
+    "isAvailable": true,
+    "image": "images/product-7.jpg",
+    "description": "Мягкий пенал на молнии для ручек, карандашей и мелких школьных принадлежностей."
+  },
+  {
+    "id": 8,
+    "title": "Блокнот «Белый мишка»",
+    "category": "stationery",
+    "price": 590,
+    "discountPercent": 0,
+    "rating": 4.4,
+    "isAvailable": true,
+    "image": "images/product-8.jpg",
+    "description": "Блокнот А5 на 96 страниц в клетку: удобно вести лекции и списки дел."
+  },
+  {
+    "id": 9,
+    "title": "Ночник «Зайка»",
+    "category": "light",
+    "price": 1490,
+    "discountPercent": 0,
+    "rating": 4.8,
+    "isAvailable": true,
+    "image": "images/product-9.jpg",
+    "description": "Тёплый ночник с мягким рассеянным светом для рабочего стола."
+  }
+]
