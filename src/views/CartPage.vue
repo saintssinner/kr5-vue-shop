@@ -41,7 +41,7 @@
               <img
                 v-if="line.image"
                 class="cart-item__image"
-                :src="line.image"
+                :src="assetUrl(line.image)"
                 alt=""
                 width="800"
                 height="800"
@@ -121,6 +121,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { getProducts } from '../api/productsApi'
 import { useCart } from '../composables/useCart'
 import { formatPrice, getFinalPrice } from '../utils/productUtils'
+import { assetUrl } from '../utils/assetUrl'
 
 const { cartItems, totalCount, increaseQuantity, decreaseQuantity, removeFromCart, clearCart } =
   useCart()

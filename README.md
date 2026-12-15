@@ -258,4 +258,9 @@ kr5-vue-shop/
 
 ## Ссылка на опубликованную версию
 
-Публикация проекта не выполнялась; проект запускается локально командой `npm run dev`.
+GitHub Pages: https://saintssinner.github.io/kr5-vue-shop/
+
+Публикация выполняется автоматически через GitHub Actions (`.github/workflows/deploy.yml`)
+при каждом push в ветку `main`: проект собирается командой `npm run build` с `base: '/kr5-vue-shop/'`
+и выгружается на GitHub Pages. Для SPA-маршрутов (`/catalog/1`, `/order` и т.д.) при сборке создаётся
+копия `index.html` → `404.html`, чтобы прямые ссылки и перезагрузка страниц работали на Pages.

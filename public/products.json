@@ -7,7 +7,7 @@
     "discountPercent": 10,
     "rating": 4.7,
     "isAvailable": true,
-    "image": "/images/product-1.jpg",
+    "image": "images/product-1.jpg",
     "description": "Вместительный рюкзак объёмом 20 л с отделением для ноутбука до 15,6\" и мягкой спинкой."
   },
   {
@@ -18,7 +18,7 @@
     "discountPercent": 0,
     "rating": 4.5,
     "isAvailable": true,
-    "image": "/images/product-2.jpg",
+    "image": "images/product-2.jpg",
     "description": "Комплект из 5 тетрадей в клетку по 48 листов с яркими обложками."
   },
   {
@@ -29,7 +29,7 @@
     "discountPercent": 20,
     "rating": 4.2,
     "isAvailable": false,
-    "image": "/images/product-3.jpg",
+    "image": "images/product-3.jpg",
     "description": "Накладные наушники с шумоподавлением для тихих занятий и поездок."
   },
   {
@@ -40,7 +40,7 @@
     "discountPercent": 10,
     "rating": 4.0,
     "isAvailable": true,
-    "image": "/images/product-4.jpg",
+    "image": "images/product-4.jpg",
     "description": "12 цветных ручек и 6 маркеров для конспектов, заметок и оформления проектов."
   },
   {
@@ -51,7 +51,7 @@
     "discountPercent": 0,
     "rating": 4.9,
     "isAvailable": true,
-    "image": "/images/product-5.jpg",
+    "image": "images/product-5.jpg",
     "description": "Термос 0,5 л из нержавеющей стали: держит тепло до 12 часов."
   },
   {
@@ -62,7 +62,7 @@
     "discountPercent": 0,
     "rating": 4.1,
     "isAvailable": true,
-    "image": "/images/product-6.jpg",
+    "image": "images/product-6.jpg",
     "description": "Настольная LED-лампа с регулировкой яркости и температуры света."
   },
   {
@@ -73,7 +73,7 @@
     "discountPercent": 10,
     "rating": 4.6,
     "isAvailable": true,
-    "image": "/images/product-7.jpg",
+    "image": "images/product-7.jpg",
     "description": "Мягкий пенал на молнии для ручек, карандашей и мелких школьных принадлежностей."
   },
   {
@@ -84,7 +84,7 @@
     "discountPercent": 0,
     "rating": 4.4,
     "isAvailable": true,
-    "image": "/images/product-8.jpg",
+    "image": "images/product-8.jpg",
     "description": "Блокнот А5 на 96 страниц в клетку: удобно вести лекции и списки дел."
   },
   {
@@ -95,7 +95,7 @@
     "discountPercent": 0,
     "rating": 4.8,
     "isAvailable": true,
-    "image": "/images/product-9.jpg",
+    "image": "images/product-9.jpg",
     "description": "Тёплый ночник с мягким рассеянным светом для рабочего стола."
   }
 ]

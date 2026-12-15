@@ -8,7 +8,7 @@
       <img
         v-if="product.image"
         class="product-card__image"
-        :src="product.image"
+        :src="assetUrl(product.image)"
         alt=""
         width="800"
         height="800"
@@ -66,6 +66,7 @@
 
 <script setup>
 import { formatPrice, getCategoryTitle, getFinalPrice, hasDiscount } from '../utils/productUtils'
+import { assetUrl } from '../utils/assetUrl'
 
 defineProps({
   product: {

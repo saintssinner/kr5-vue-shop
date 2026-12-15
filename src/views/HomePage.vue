@@ -16,7 +16,7 @@
 
       <img
         class="hero__image"
-        src="/images/hero.jpg"
+        :src="heroImage"
         alt="Три весёлых персонажа учебного магазина «Зачётка»"
         width="1200"
         height="338"
@@ -88,6 +88,12 @@
     </section>
   </div>
 </template>
+
+<script setup>
+import { assetUrl } from '../utils/assetUrl'
+
+const heroImage = assetUrl('images/hero.jpg')
+</script>
 
 <style scoped>
 .home-page {
