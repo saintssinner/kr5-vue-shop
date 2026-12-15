@@ -258,9 +258,18 @@ kr5-vue-shop/
 
 ## Ссылка на опубликованную версию
 
-GitHub Pages: https://saintssinner.github.io/kr5-vue-shop/
+GitHub Pages: **https://saintssinner.github.io/kr5-vue-shop/**
 
 Публикация выполняется автоматически через GitHub Actions (`.github/workflows/deploy.yml`)
-при каждом push в ветку `main`: проект собирается командой `npm run build` с `base: '/kr5-vue-shop/'`
-и выгружается на GitHub Pages. Для SPA-маршрутов (`/catalog/1`, `/order` и т.д.) при сборке создаётся
-копия `index.html` → `404.html`, чтобы прямые ссылки и перезагрузка страниц работали на Pages.
+при каждом push в ветку `main`: проект собирается командой `npm run build` с
+`base: '/kr5-vue-shop/'`, а содержимое `dist/` выгружается в ветку `gh-pages`, из которой
+GitHub Pages публикует сайт (источник Pages: ветка `gh-pages`, папка `/`).
+
+Для корректной работы SPA на GitHub Pages:
+
+- пути к `products.json` и изображениям формируются с учётом `BASE_URL` (`src/api/productsApi.js`,
+  `src/utils/assetUrl.js`);
+- при сборке `dist/index.html` копируется в `dist/404.html` — GitHub Pages отдаёт эту страницу
+  для любого неизвестного пути, а Vue Router разбирает адрес на клиенте. Поэтому прямые ссылки
+  и перезагрузка маршрутов (`/kr5-vue-shop/catalog/1`, `/kr5-vue-shop/order`, `/kr5-vue-shop/cart`
+  и т.д.) работают.
