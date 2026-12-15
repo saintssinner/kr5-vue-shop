@@ -2,7 +2,8 @@
 // Сейчас источник данных — mock-файл public/products.json.
 // При появлении backend достаточно заменить PRODUCTS_URL на адрес API, например '/api/products'.
 
-const PRODUCTS_URL = '/products.json'
+// BASE_URL учитывает публикацию по подпути (GitHub Pages: /kr5-vue-shop/)
+const PRODUCTS_URL = `${import.meta.env.BASE_URL}products.json`
 
 async function requestJson(url, options = {}) {
   const response = await fetch(url, options)

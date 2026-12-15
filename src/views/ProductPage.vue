@@ -27,7 +27,7 @@
         <img
           v-if="product.image"
           class="product-details__image"
-          :src="product.image"
+          :src="assetUrl(product.image)"
           :alt="product.title"
           width="800"
           height="800"
@@ -110,6 +110,7 @@ import { useRoute } from 'vue-router'
 import { getProductById } from '../api/productsApi'
 import { useCart } from '../composables/useCart'
 import { formatPrice, getCategoryTitle, getFinalPrice, hasDiscount } from '../utils/productUtils'
+import { assetUrl } from '../utils/assetUrl'
 
 const route = useRoute()
 const { addToCart } = useCart()
